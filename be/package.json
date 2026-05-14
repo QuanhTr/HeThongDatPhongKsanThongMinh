@@ -1,0 +1,29 @@
+{
+  "name": "smart-hotel-booking",
+  "version": "1.0.0",
+  "description": "Express.js backend with NestJS-like modular structure",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "nodemon src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.0",
+    "nodemailer": "^8.0.3",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "fast-check": "^4.6.0",
+    "jest": "^30.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
