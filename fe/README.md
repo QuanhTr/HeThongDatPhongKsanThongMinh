@@ -1,6 +1,6 @@
 # Hotel Booking — Frontend (React + Vite + TailwindCSS)
 
-> Tài liệu phục vụ **giảng dạy**: giải thích đủ để fresher cài đặt, chạy, đọc hiểu cấu trúc và làm theo từ đầu.
+
 
 ---
 
@@ -414,4 +414,3 @@ server: {
 
 ---
 
-**Chúc giảng dạy vui!** Cấu trúc đã được tinh gọn để fresher đọc tuyến tính từ trên xuống là hiểu được app.
