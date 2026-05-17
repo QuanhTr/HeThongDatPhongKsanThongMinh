@@ -1,6 +1,5 @@
 # Smart Hotel Booking — Backend (Express + PostgreSQL)
 
-> Tài liệu này phục vụ **giảng dạy** — giải thích từng bước cài đặt, cách app chạy, lý do dùng từng thư viện. Đọc tuần tự là hiểu được toàn bộ.
 
 ---
 
@@ -455,4 +454,3 @@ smart-hotel-booking/
 
 ---
 
-**Chúc giảng dạy vui vẻ!** Mọi file đã có doc block tiếng Việt ở đầu — học viên có thể mở từng file đọc tuần tự là hiểu.
